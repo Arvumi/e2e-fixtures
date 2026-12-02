@@ -2,7 +2,7 @@
 // environment rather than a value baked in at build time.
 export const dynamic = "force-dynamic";
 
-const MARKER = "e2e-marker-main";
+const MARKER = "e2e-marker-change";
 
 export default function Page() {
   return (

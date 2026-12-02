@@ -1,4 +1,4 @@
-const MARKER = "e2e-marker-main";
+const MARKER = "e2e-marker-change";
 
 exports.handler = async (request) => {
   const query = new URLSearchParams(request.query ?? "");
