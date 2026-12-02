@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "runtime": "node",
+  "routes": [
+    { "path": "/api/hello", "entrypoint": "hello.cjs", "env": ["E2E_MESSAGE"] },
+    { "path": "/api/tick", "entrypoint": "tick.cjs", "env": ["CRON_SECRET"] }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "crons": [
+    { "path": "/api/tick", "schedule": "*/5 * * * *" }
+  ]
+}
